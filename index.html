@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GloWerkz Garage – 8 Kits Endless Style</title>
+  <meta name="description" content="Neon street-mod lighting kits. Mercedes, Universal, Starlights, BMW, Audi, Range Rover. Sydney mobile installs." />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://js.stripe.com/v3/"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-dark">
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <header class="container header">
+    <div class="logo">GloWerkz <span>Garage</span></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link">Booking</a>
+      <a href="ratings.html" class="nav-link">Ratings & Comments</a>
+      <a href="enquiries.html" class="nav-link">General Enquiries</a>
+      <a href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener" class="insta">@glowerkz_garage</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay loop muted playsinline poster="assets/placeholders/hero_poster.png" aria-label="Background driving video">
+        <!-- Add your video source below when ready -->
+        <!-- <source src="assets/hero.mp4" type="video/mp4" /> -->
+      </video>
+      <div class="hero-overlay">
+        <h1 class="title-glow">3 Kits. Endless Style.</h1>
+        <a href="#kits" class="btn btn-primary btn-glow">Shop Now</a>
+      </div>
+      <div class="orbs"><span></span><span></span><span></span></div>
+    </section>
+
+    <section id="kits" class="container section">
+      <h2 class="section-title">Choose Your Kit</h2>
+      <div class="grid kits-grid">
+
+        <!-- Original 3 -->
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_mercedes.png" alt="Mercedes Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">Mercedes Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$600</span> <span class="note">kit price</span></p>
+            <p class="price alt"><span class="num">$1250</span> <span class="note">supplied & installed</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_universal.png" alt="Universal Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">Universal Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$150</span> <span class="note">kit price</span></p>
+            <p class="price alt"><span class="num">$400</span> <span class="note">supplied & installed</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_starlights.png" alt="Starlights Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">Starlights Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$200</span> <span class="note">kit price</span></p>
+            <p class="price alt"><span class="num">$850</span> <span class="note">supplied & installed</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <!-- New 5 -->
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_bmw_f30.svg" alt="BMW F30 3 Series Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">BMW F30 3 Series Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$500</span> <span class="note">kit price</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_bmw_f20.svg" alt="BMW F20 2 Series Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">BMW F20 2 Series Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$400</span> <span class="note">kit price</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_audi_a3.svg" alt="Audi A3 Specific Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">Audi A3 Specific Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$450</span> <span class="note">kit price</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_velar.svg" alt="Range Rover Velar Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">Range Rover Velar Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$600</span> <span class="note">kit price</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+        <article class="card neon-card">
+          <div class="media-thumb"><img src="assets/placeholders/kit_vogue.png" alt="Range Rover Vogue Kit"/></div>
+          <div class="card-header"><h3 class="kit-name">Range Rover Vogue Kit</h3></div>
+          <div class="card-body">
+            <p class="price"><span class="num">$650</span> <span class="note">kit price</span></p>
+          </div>
+          <div class="card-actions">
+            <a href="booking.html" class="btn btn-secondary btn-glow">Book Install</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="gallery" class="container section">
+      <h2 class="section-title">From The Community</h2>
+      <p class="section-sub">Tag <a class="accent" href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener">@glowerkz_garage</a> to be featured!</p>
+      <div class="grid gallery-grid">
+        <img class="gallery-item" src="assets/placeholders/square_1.svg" alt="Community 01"/>
+        <img class="gallery-item" src="assets/placeholders/square_2.svg" alt="Community 02"/>
+        <img class="gallery-item" src="assets/placeholders/square_3.svg" alt="Community 03"/>
+        <img class="gallery-item" src="assets/placeholders/square_4.svg" alt="Community 04"/>
+        <img class="gallery-item" src="assets/placeholders/square_5.svg" alt="Community 05"/>
+        <img class="gallery-item" src="assets/placeholders/square_6.svg" alt="Community 06"/>
+      </div>
+    </section>
+
+    <section id="social-proof" class="container section">
+      <h2 class="section-title">As Seen On</h2>
+      <div class="proof-logos">
+        <div class="proof-logo">LOGO</div><div class="proof-logo">LOGO</div>
+        <div class="proof-logo">LOGO</div><div class="proof-logo">LOGO</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> GloWerkz Garage • Sydney (Mobile Service)</p>
+    <nav class="footer-nav">
+      <a href="booking.html">Book Install</a>
+      <a href="#kits">Shop Kits</a>
+      <a href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </footer>
+
+  <a class="mobile-cta" href="booking.html">Book Your Install Now</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

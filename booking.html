@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GloWerkz Garage – Book Your Install</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-dark">
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <header class="container header">
+    <div class="logo">GloWerkz <span>Garage</span></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link active">Booking</a>
+      <a href="ratings.html" class="nav-link">Ratings & Comments</a>
+      <a href="enquiries.html" class="nav-link">General Enquiries</a>
+      <a href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener" class="insta">@glowerkz_garage</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container section booking">
+      <h1 class="section-title">Book Your Install</h1>
+      <p class="section-sub">A deposit is required to finalize the booking. We'll email you payment instructions after you submit.</p>
+
+      <form action="https://formspree.io/f/mjkozpqq" method="POST" class="booking-form">
+        <div class="form-row">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="Full Name" placeholder="Your name" required />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="Email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-row">
+          <label for="location">Location</label>
+          <input type="text" id="location" name="Location" />
+        </div>
+
+        <div class="form-row">
+          <label for="date">Preferred Date *</label>
+          <input type="date" id="date" name="Preferred Date" required />
+        </div>
+
+        <div class="form-row">
+          <label for="kit">Kit Type *</label>
+          <select id="kit" name="Kit Type" required>
+            <option>Mercedes Kit</option>
+            <option>Universal Kit</option>
+            <option>Starlight Headliner</option>
+            <option>BMW F30 3 Series</option>
+            <option>BMW F20 2 Series</option>
+            <option>Audi A3 Specific</option>
+            <option>Range Rover Velar</option>
+            <option>Range Rover Vogue</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-glow submit-btn">Submit Booking</button>
+      </form>
+
+      <p class="hint">Want to leave a review? <a class="accent" href="ratings.html">Go to Ratings & Comments</a></p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> GloWerkz Garage • Sydney (Mobile Service)</p>
+    <nav class="footer-nav">
+      <a href="index.html#kits">Shop Kits</a>
+      <a href="ratings.html">Ratings</a>
+      <a href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </footer>
+
+  <a class="mobile-cta" href="booking.html">Book Your Install Now</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

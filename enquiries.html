@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>General Enquiries – GloWerkz Garage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-dark">
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <header class="container header">
+    <div class="logo">GloWerkz <span>Garage</span></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link">Booking</a>
+      <a href="ratings.html" class="nav-link">Ratings & Comments</a>
+      <a href="enquiries.html" class="nav-link active">General Enquiries</a>
+      <a href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener" class="insta">@glowerkz_garage</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container section booking">
+      <h1 class="section-title">General Enquiries</h1>
+      <p class="section-sub">Use this form for any questions. We'll aim to respond within 24–48 hours.</p>
+
+      <form action="https://formspree.io/f/mjkozpqq" method="POST" class="booking-form">
+        <div class="form-row">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="Name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="Email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message *</label>
+          <textarea id="message" name="Message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-glow submit-btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> GloWerkz Garage • Sydney (Mobile Service)</p>
+    <nav class="footer-nav">
+      <a href="index.html#kits">Shop Kits</a>
+      <a href="booking.html">Book Install</a>
+    </nav>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

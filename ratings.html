@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ratings & Comments – GloWerkz Garage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-dark" onload="Ratings.init()">
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <header class="container header">
+    <div class="logo">GloWerkz <span>Garage</span></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="booking.html" class="nav-link">Booking</a>
+      <a href="ratings.html" class="nav-link active">Ratings & Comments</a>
+      <a href="enquiries.html" class="nav-link">General Enquiries</a>
+      <a href="https://instagram.com/glowerkz_garage" target="_blank" rel="noopener" class="insta">@glowerkz_garage</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1 class="section-title">Ratings & Comments</h1>
+      <div class="rating-card card neon-card">
+        <div class="stars-input" aria-label="Star Rating">
+          <button data-stars="1">★</button>
+          <button data-stars="2">★</button>
+          <button data-stars="3">★</button>
+          <button data-stars="4">★</button>
+          <button data-stars="5">★</button>
+        </div>
+        <textarea id="ratingComment" rows="4" placeholder="Tell us what you loved or what we can improve…"></textarea>
+        <div class="rating-actions">
+          <button class="btn btn-primary btn-glow" onclick="Ratings.submit()">Submit</button>
+        </div>
+      </div>
+
+      <h2 class="section-title">Recent Reviews</h2>
+      <div id="ratingsList" class="ratings-list"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> GloWerkz Garage • Sydney (Mobile Service)</p>
+    <nav class="footer-nav">
+      <a href="index.html#kits">Shop Kits</a>
+      <a href="booking.html">Book Install</a>
+    </nav>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
